@@ -1,0 +1,165 @@
+record_id,source_system,department,country,customer_id,customer_name,data_quality_score,record_quality_score,validation_status,failure_severity,missing_fields_count,is_duplicate_any,is_anomaly,schema_valid
+DQ-40121,Salesforce,Customer Success,Spain,CUST-1032,Seattle DataHub,23,32.85,Failed,Critical,1,False,True,False
+DQ-40089,Databricks,Operations,Belgium,CUST-1034,Mumbai HealthLink,27,34.65,Failed,Critical,1,False,True,False
+DQ-40009,Salesforce,Finance,Spain,CUST-1013,Tundra Goods,25,36.25,Failed,Critical,0,False,True,False
+DQ-40099,Salesforce,Support,Italy,CUST-1032,Seattle DataHub,40,38.0,Failed,Critical,2,False,True,False
+DQ-40153,HubSpot,Operations,Sweden,CUST-1018,Copenhagen Med,29,38.05,Failed,Critical,0,False,True,False
+DQ-40016,HubSpot,Support,United Kingdom,CUST-1021,Brightline Analytics,30,38.5,Failed,Critical,0,False,True,False
+DQ-40076,Salesforce,Finance,Brazil,CUST-1027,Cape Town Apps,31,38.95,Failed,Critical,0,False,True,False
+DQ-40091,HubSpot,Operations,Canada,CUST-1009,Kestrel Markets,36,41.2,Failed,Critical,0,False,True,False
+DQ-40051,BigQuery,Operations,United Kingdom,CUST-1005,Aegis Cloud,46,43.2,Failed,Critical,1,False,True,False
+DQ-40137,Salesforce,Support,Singapore,CUST-1014,Onyx Manufacturing,44,44.8,Failed,High,0,False,True,False
+DQ-40017,Salesforce,Finance,United States,CUST-1002,Helix Biotech,45,45.25,Failed,Critical,0,False,True,False
+DQ-40160,Databricks,Support,France,CUST-1032,Seattle DataHub,47,46.15,Failed,High,0,False,True,False
+DQ-40126,BigQuery,Finance,Spain,CUST-1009,Kestrel Markets,49,47.05,Failed,High,0,False,True,False
+DQ-40007,HubSpot,Sales,United States,CUST-1029,Singapore HealthOne,50,47.5,Failed,High,0,False,True,False
+DQ-40088,BigQuery,Operations,Singapore,CUST-1011,Verde Pharma,55,49.75,Warning,High,0,False,True,False
+DQ-40039,Databricks,Customer Success,Italy,CUST-1014,Onyx Manufacturing,60,52.0,Warning,High,0,False,True,False
+DQ-40023,BigQuery,Sales,Belgium,CUST-1027,Cape Town Apps,67,55.15,Warning,High,0,False,True,False
+DQ-40004,Databricks,Operations,Argentina,CUST-1009,Kestrel Markets,71,56.95,Warning,High,0,False,True,False
+DQ-40155,HubSpot,Finance,Australia,CUST-1025,Bengaluru Forge,75,58.75,Warning,High,0,False,True,False
+DQ-40044,HubSpot,Operations,Singapore,CUST-1003,BlueHarbor Retail,70,61.5,Warning,Medium,0,True,True,True
+DQ-40093,Snowflake,Sales,Japan,CUST-1017,Halden Bank,72,62.4,Warning,Medium,0,True,True,True
+DQ-40069,Snowflake,Operations,Austria,CUST-1008,Sturm Industries,71,76.95,Warning,High,0,False,True,True
+DQ-40035,BigQuery,Support,Austria,CUST-1032,Seattle DataHub,88,84.6,Passed,None,0,False,True,True
+DQ-40003,HubSpot,Operations,South Korea,CUST-1002,Helix Biotech,88,84.6,Passed,None,0,False,True,True
+DQ-40041,HubSpot,Sales,Ireland,CUST-1020,Orbita Retail,88,84.6,Passed,None,0,False,True,True
+DQ-40050,Databricks,Support,Netherlands,CUST-1034,Mumbai HealthLink,88,84.6,Passed,None,0,False,True,True
+DQ-40008,HubSpot,Support,South Korea,CUST-1021,Brightline Analytics,88,84.6,Passed,None,0,False,True,True
+DQ-40043,Snowflake,Sales,Argentina,CUST-1014,Onyx Manufacturing,88,84.6,Passed,None,0,False,True,True
+DQ-40118,Salesforce,Finance,United States,CUST-1003,BlueHarbor Retail,88,84.6,Passed,None,0,False,True,True
+DQ-40116,Databricks,Sales,Australia,CUST-1011,Verde Pharma,88,84.6,Passed,None,0,False,True,True
+DQ-40105,Snowflake,Customer Success,Portugal,CUST-1029,Singapore HealthOne,88,84.6,Passed,None,0,False,True,True
+DQ-40094,Databricks,Support,Poland,CUST-1020,Orbita Retail,88,84.6,Passed,None,0,False,True,True
+DQ-40010,HubSpot,Customer Success,Australia,CUST-1019,Praga Steelworks,88,84.6,Passed,None,0,False,True,True
+DQ-40149,HubSpot,Finance,Brazil,CUST-1016,Nimbus Cloud Co,88,84.6,Passed,None,0,False,True,True
+DQ-40135,BigQuery,Customer Success,Canada,CUST-1001,Nordwind Logistics,88,84.6,Passed,None,0,False,True,True
+DQ-40164,Databricks,Finance,Canada,CUST-1026,São Paulo Pay,66,84.7,Warning,High,0,False,False,True
+DQ-40123,Snowflake,Finance,Portugal,CUST-1023,Sunrise Wellness,89,85.05,Passed,None,0,False,True,True
+DQ-40053,HubSpot,Finance,Sweden,CUST-1002,Helix Biotech,89,85.05,Passed,None,0,False,True,True
+DQ-40150,HubSpot,Customer Success,Portugal,CUST-1007,Polaris Health,89,85.05,Passed,None,0,False,True,True
+DQ-40146,Snowflake,Customer Success,Singapore,CUST-1008,Sturm Industries,89,85.05,Passed,None,0,False,True,True
+DQ-40132,Databricks,Sales,Finland,CUST-1029,Singapore HealthOne,89,85.05,Passed,None,0,False,True,True
+DQ-40032,Databricks,Sales,United States,CUST-1022,Maple Insurance,89,85.05,Passed,None,0,False,True,True
+DQ-40031,Databricks,Operations,India,CUST-1010,Lumen Retail Group,89,85.05,Passed,None,0,False,True,True
+DQ-40073,Snowflake,Customer Success,Ireland,CUST-1026,São Paulo Pay,90,85.5,Passed,None,0,False,True,True
+DQ-40058,BigQuery,Support,Singapore,CUST-1013,Tundra Goods,90,85.5,Passed,None,0,False,True,True
+DQ-40049,Salesforce,Operations,Sweden,CUST-1025,Bengaluru Forge,90,85.5,Passed,None,0,False,True,True
+DQ-40072,HubSpot,Sales,Denmark,CUST-1010,Lumen Retail Group,90,85.5,Passed,None,0,False,True,True
+DQ-40005,Snowflake,Sales,Australia,CUST-1005,Aegis Cloud,90,85.5,Passed,None,0,False,True,True
+DQ-40071,Databricks,Operations,Brazil,CUST-1016,Nimbus Cloud Co,90,85.5,Passed,None,0,False,True,True
+DQ-40082,BigQuery,Sales,Norway,CUST-1021,Brightline Analytics,90,85.5,Passed,None,0,False,True,True
+DQ-40074,Databricks,Operations,United States,CUST-1011,Verde Pharma,90,85.5,Passed,None,0,False,True,True
+DQ-40102,Databricks,Finance,United Kingdom,CUST-1005,Aegis Cloud,90,85.5,Passed,None,0,False,True,True
+DQ-40092,Salesforce,Finance,Denmark,CUST-1023,Sunrise Wellness,90,85.5,Passed,None,0,False,True,True
+DQ-40162,Snowflake,Finance,India,CUST-1034,Mumbai HealthLink,90,85.5,Passed,None,0,False,True,True
+DQ-40131,BigQuery,Support,Singapore,CUST-1020,Orbita Retail,91,85.95,Passed,None,0,False,True,True
+DQ-40129,BigQuery,Sales,Belgium,CUST-1017,Halden Bank,91,85.95,Passed,None,0,False,True,True
+DQ-40001,HubSpot,Sales,Spain,CUST-1034,Mumbai HealthLink,91,85.95,Passed,None,0,False,True,True
+DQ-40057,Snowflake,Support,South Korea,CUST-1025,Bengaluru Forge,91,85.95,Passed,None,0,False,True,True
+DQ-40048,BigQuery,Sales,United States,CUST-1003,BlueHarbor Retail,91,85.95,Passed,None,0,False,True,True
+DQ-40114,Salesforce,Customer Success,Argentina,CUST-1027,Cape Town Apps,91,85.95,Passed,None,0,False,True,True
+DQ-40106,Salesforce,Customer Success,Austria,CUST-1032,Seattle DataHub,91,85.95,Passed,None,0,False,True,True
+DQ-40103,BigQuery,Sales,Canada,CUST-1008,Sturm Industries,91,85.95,Passed,None,0,False,True,True
+DQ-40095,BigQuery,Sales,Japan,CUST-1027,Cape Town Apps,91,85.95,Passed,None,0,False,True,True
+DQ-40101,Salesforce,Sales,India,CUST-1007,Polaris Health,91,85.95,Passed,None,0,False,True,True
+DQ-40161,Salesforce,Customer Success,France,CUST-1015,Helios Software,91,85.95,Passed,None,0,False,True,True
+DQ-40140,Salesforce,Operations,Germany,CUST-1029,Singapore HealthOne,92,86.4,Passed,None,0,False,True,True
+DQ-40159,Salesforce,Operations,Ireland,CUST-1017,Halden Bank,92,86.4,Passed,None,0,False,True,True
+DQ-40047,Snowflake,Operations,Portugal,CUST-1030,Auckland MarketCo,92,86.4,Passed,None,0,False,True,True
+DQ-40120,BigQuery,Operations,United Kingdom,CUST-1029,Singapore HealthOne,92,86.4,Passed,None,0,False,True,True
+DQ-40122,Databricks,Operations,Norway,CUST-1021,Brightline Analytics,92,86.4,Passed,None,0,False,True,True
+DQ-40098,Snowflake,Customer Success,Ireland,CUST-1034,Mumbai HealthLink,92,86.4,Passed,None,0,False,True,True
+DQ-40104,Databricks,Support,Canada,CUST-1018,Copenhagen Med,92,86.4,Passed,None,0,False,True,True
+DQ-40061,BigQuery,Sales,Spain,CUST-1018,Copenhagen Med,92,86.4,Passed,None,0,False,True,True
+DQ-40046,BigQuery,Operations,Norway,CUST-1018,Copenhagen Med,92,86.4,Passed,None,0,False,True,True
+DQ-40052,Snowflake,Finance,Singapore,CUST-1013,Tundra Goods,92,86.4,Passed,None,0,False,True,True
+DQ-40054,BigQuery,Finance,Australia,CUST-1027,Cape Town Apps,92,86.4,Passed,None,0,False,True,True
+DQ-40028,Databricks,Sales,Germany,CUST-1013,Tundra Goods,92,86.4,Passed,None,0,False,True,True
+DQ-40011,BigQuery,Sales,Netherlands,CUST-1010,Lumen Retail Group,92,86.4,Passed,None,0,False,True,True
+DQ-40012,Databricks,Finance,Germany,CUST-1020,Orbita Retail,92,86.4,Passed,None,0,False,True,True
+DQ-40027,Snowflake,Support,Brazil,CUST-1017,Halden Bank,92,86.4,Passed,None,0,False,True,True
+DQ-40125,BigQuery,Customer Success,Poland,CUST-1009,Kestrel Markets,93,86.85,Passed,None,0,False,True,True
+DQ-40018,BigQuery,Support,Sweden,CUST-1005,Aegis Cloud,93,86.85,Passed,None,0,False,True,True
+DQ-40030,Salesforce,Finance,France,CUST-1015,Helios Software,93,86.85,Passed,None,0,False,True,True
+DQ-40040,Salesforce,Support,Netherlands,CUST-1009,Kestrel Markets,93,86.85,Passed,None,0,False,True,True
+DQ-40056,Salesforce,Sales,Japan,CUST-1005,Aegis Cloud,93,86.85,Passed,None,0,False,True,True
+DQ-40060,BigQuery,Sales,Sweden,CUST-1014,Onyx Manufacturing,93,86.85,Passed,None,0,False,True,True
+DQ-40080,BigQuery,Customer Success,United Kingdom,CUST-1014,Onyx Manufacturing,93,86.85,Passed,None,0,False,True,True
+DQ-40065,Salesforce,Customer Success,Australia,CUST-1025,Bengaluru Forge,93,86.85,Passed,None,0,False,True,True
+DQ-40036,Databricks,Customer Success,Mexico,CUST-1028,Doha LogiTech,93,86.85,Passed,None,0,False,True,True
+DQ-40119,HubSpot,Support,Japan,CUST-1002,Helix Biotech,94,87.3,Passed,None,0,False,True,True
+DQ-40113,HubSpot,Customer Success,Finland,CUST-1008,Sturm Industries,94,87.3,Passed,None,0,False,True,True
+DQ-40112,Snowflake,Operations,Brazil,CUST-1030,Auckland MarketCo,94,87.3,Passed,None,0,False,True,True
+DQ-40110,BigQuery,Operations,Austria,CUST-1012,Iberia DataWorks,94,87.3,Passed,None,0,False,True,True
+DQ-40078,Snowflake,Operations,Netherlands,CUST-1035,Lyon BioCorp,94,87.3,Passed,None,0,False,True,True
+DQ-40085,HubSpot,Customer Success,Norway,CUST-1001,Nordwind Logistics,94,87.3,Passed,None,0,False,True,True
+DQ-40096,Salesforce,Sales,Spain,CUST-1015,Helios Software,94,87.3,Passed,None,0,False,True,True
+DQ-40006,BigQuery,Support,Canada,CUST-1009,Kestrel Markets,94,87.3,Passed,None,0,False,True,True
+DQ-40059,HubSpot,Support,Austria,CUST-1002,Helix Biotech,94,87.3,Passed,None,0,False,True,True
+DQ-40038,Salesforce,Support,United Kingdom,CUST-1002,Helix Biotech,94,87.3,Passed,None,0,False,True,True
+DQ-40002,BigQuery,Customer Success,Italy,CUST-1023,Sunrise Wellness,94,87.3,Passed,None,0,False,True,True
+DQ-40147,HubSpot,Finance,France,CUST-1027,Cape Town Apps,94,87.3,Passed,None,0,False,True,True
+DQ-40143,Snowflake,Finance,India,CUST-1026,São Paulo Pay,94,87.3,Passed,None,0,False,True,True
+DQ-40156,Snowflake,Customer Success,Argentina,CUST-1012,Iberia DataWorks,94,87.3,Passed,None,0,False,True,True
+DQ-40157,Salesforce,Finance,Japan,CUST-1009,Kestrel Markets,94,87.3,Passed,None,0,False,True,True
+DQ-40138,BigQuery,Support,United Kingdom,CUST-1028,Doha LogiTech,94,87.3,Passed,None,0,False,True,True
+DQ-40136,Databricks,Operations,Austria,CUST-1027,Cape Town Apps,94,87.3,Passed,None,0,False,True,True
+DQ-40141,HubSpot,Sales,Australia,CUST-1012,Iberia DataWorks,94,87.3,Passed,None,0,False,True,True
+DQ-40139,Databricks,Operations,Austria,CUST-1021,Brightline Analytics,94,87.3,Passed,None,0,False,True,True
+DQ-40151,Databricks,Operations,Japan,CUST-1024,Kanto FoodMart,95,87.75,Passed,None,0,False,True,True
+DQ-40148,Snowflake,Operations,Sweden,CUST-1026,São Paulo Pay,95,87.75,Passed,None,0,False,True,True
+DQ-40154,BigQuery,Operations,Poland,CUST-1012,Iberia DataWorks,95,87.75,Passed,None,0,False,True,True
+DQ-40163,BigQuery,Finance,India,CUST-1005,Aegis Cloud,95,87.75,Passed,None,0,False,True,True
+DQ-40127,HubSpot,Support,Mexico,CUST-1034,Mumbai HealthLink,95,87.75,Passed,None,0,False,True,True
+DQ-40108,Snowflake,Support,Spain,CUST-1030,Auckland MarketCo,95,87.75,Passed,None,0,False,True,True
+DQ-40100,Databricks,Operations,Netherlands,CUST-1034,Mumbai HealthLink,95,87.75,Passed,None,0,False,True,True
+DQ-40087,Databricks,Customer Success,Japan,CUST-1020,Orbita Retail,95,87.75,Passed,None,0,False,True,True
+DQ-40042,Databricks,Customer Success,Belgium,CUST-1024,Kanto FoodMart,95,87.75,Passed,None,0,False,True,True
+DQ-40025,Snowflake,Support,Austria,CUST-1024,Kanto FoodMart,95,87.75,Passed,None,0,False,True,True
+DQ-40014,HubSpot,Operations,France,CUST-1006,Mistral Pay,95,87.75,Passed,None,0,False,True,True
+DQ-40055,Databricks,Operations,India,CUST-1009,Kestrel Markets,95,87.75,Passed,None,0,False,True,True
+DQ-40086,Databricks,Sales,France,CUST-1022,Maple Insurance,95,87.75,Passed,None,0,False,True,True
+DQ-40075,Databricks,Support,United Kingdom,CUST-1008,Sturm Industries,95,87.75,Passed,None,0,False,True,True
+DQ-40079,Databricks,Operations,Germany,CUST-1016,Nimbus Cloud Co,95,87.75,Passed,None,0,False,True,True
+DQ-40070,Databricks,Sales,Finland,CUST-1015,Helios Software,95,87.75,Passed,None,0,False,True,True
+DQ-40081,HubSpot,Operations,Sweden,CUST-1013,Tundra Goods,95,87.75,Passed,None,0,False,True,True
+DQ-40109,Databricks,Operations,Finland,CUST-1030,Auckland MarketCo,95,87.75,Passed,None,0,False,True,True
+DQ-40062,HubSpot,Operations,Argentina,CUST-1004,Volta FinServ,95,87.75,Passed,None,0,False,True,True
+DQ-40063,Salesforce,Finance,Finland,CUST-1011,Verde Pharma,95,87.75,Passed,None,0,False,True,True
+DQ-40022,Snowflake,Finance,United States,CUST-1021,Brightline Analytics,96,88.2,Passed,None,0,False,True,True
+DQ-40064,Salesforce,Finance,Brazil,CUST-1035,Lyon BioCorp,96,88.2,Passed,None,0,False,True,True
+DQ-40013,Databricks,Support,Ireland,CUST-1020,Orbita Retail,96,88.2,Passed,None,0,False,True,True
+DQ-40029,Snowflake,Operations,Canada,CUST-1020,Orbita Retail,96,88.2,Passed,None,0,False,True,True
+DQ-40020,HubSpot,Customer Success,South Korea,CUST-1025,Bengaluru Forge,96,88.2,Passed,None,0,False,True,True
+DQ-40021,Salesforce,Sales,South Korea,CUST-1027,Cape Town Apps,96,88.2,Passed,None,0,False,True,True
+DQ-40019,HubSpot,Support,Sweden,CUST-1004,Volta FinServ,96,88.2,Passed,None,0,False,True,True
+DQ-40026,Snowflake,Operations,Norway,CUST-1017,Halden Bank,96,88.2,Passed,None,0,False,True,True
+DQ-40111,Databricks,Finance,Germany,CUST-1012,Iberia DataWorks,96,88.2,Passed,None,0,False,True,True
+DQ-40097,Salesforce,Sales,India,CUST-1033,Osaka Robotics,96,88.2,Passed,None,0,False,True,True
+DQ-40107,Salesforce,Finance,United Kingdom,CUST-1024,Kanto FoodMart,96,88.2,Passed,None,0,False,True,True
+DQ-40117,Databricks,Operations,Belgium,CUST-1017,Halden Bank,96,88.2,Passed,None,0,False,True,True
+DQ-40130,Databricks,Finance,Japan,CUST-1029,Singapore HealthOne,96,88.2,Passed,None,0,False,True,True
+DQ-40145,Snowflake,Customer Success,Germany,CUST-1005,Aegis Cloud,96,88.2,Passed,None,0,False,True,True
+DQ-40067,Salesforce,Support,Singapore,CUST-1010,Lumen Retail Group,96,88.2,Passed,None,0,False,True,True
+DQ-40124,BigQuery,Sales,Germany,CUST-1005,Aegis Cloud,97,88.65,Passed,None,0,False,True,True
+DQ-40142,BigQuery,Support,Sweden,CUST-1025,Bengaluru Forge,97,88.65,Passed,None,0,False,True,True
+DQ-40084,Databricks,Customer Success,Japan,CUST-1019,Praga Steelworks,97,88.65,Passed,None,0,False,True,True
+DQ-40134,Databricks,Finance,Brazil,CUST-1021,Brightline Analytics,97,88.65,Passed,None,0,False,True,True
+DQ-40045,Databricks,Operations,Netherlands,CUST-1030,Auckland MarketCo,97,88.65,Passed,None,0,False,True,True
+DQ-40083,BigQuery,Finance,Sweden,CUST-1026,São Paulo Pay,97,88.65,Passed,None,0,False,True,True
+DQ-40133,Salesforce,Support,Ireland,CUST-1035,Lyon BioCorp,97,88.65,Passed,None,0,False,True,True
+DQ-40158,Salesforce,Finance,France,CUST-1033,Osaka Robotics,98,89.1,Passed,None,0,False,True,True
+DQ-40144,Snowflake,Support,Argentina,CUST-1030,Auckland MarketCo,98,89.1,Passed,None,0,False,True,True
+DQ-40024,Salesforce,Support,Finland,CUST-1023,Sunrise Wellness,98,89.1,Passed,None,0,False,True,True
+DQ-40037,Databricks,Support,Canada,CUST-1031,Toronto MedTech,98,89.1,Passed,None,0,False,True,True
+DQ-40015,Databricks,Sales,Japan,CUST-1030,Auckland MarketCo,98,89.1,Passed,None,0,False,True,True
+DQ-40128,Salesforce,Support,United Kingdom,CUST-1026,São Paulo Pay,98,89.1,Passed,None,0,False,True,True
+DQ-40068,Snowflake,Customer Success,Finland,CUST-1032,Seattle DataHub,98,89.1,Passed,None,0,False,True,True
+DQ-40066,Databricks,Support,Finland,CUST-1009,Kestrel Markets,98,89.1,Passed,None,0,False,True,True
+DQ-40090,Salesforce,Operations,Japan,CUST-1015,Helios Software,98,89.1,Passed,None,0,False,True,True
+DQ-40115,Snowflake,Operations,United Kingdom,CUST-1013,Tundra Goods,98,89.1,Passed,None,0,False,True,True
+DQ-40077,Salesforce,Finance,Canada,CUST-1029,Singapore HealthOne,99,89.55,Passed,None,0,False,True,True
+DQ-40034,Snowflake,Customer Success,Portugal,CUST-1010,Lumen Retail Group,99,89.55,Passed,None,0,False,True,True
+DQ-40033,HubSpot,Operations,United States,CUST-1025,Bengaluru Forge,99,89.55,Passed,None,0,False,True,True
+DQ-40152,HubSpot,Support,Ireland,CUST-1001,Nordwind Logistics,99,89.55,Passed,None,0,False,True,True

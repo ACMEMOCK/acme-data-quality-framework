@@ -1,0 +1,26 @@
+source_system,department,total_records,passed,failed,warning,avg_quality_score,failure_rate_pct
+HubSpot,Operations,8,5,2,1,75.88,37.5
+BigQuery,Operations,6,4,1,1,79.0,33.33
+Snowflake,Sales,3,2,0,1,83.33,33.33
+Salesforce,Finance,12,9,3,0,79.17,25.0
+Salesforce,Support,8,6,2,0,82.5,25.0
+BigQuery,Finance,4,3,1,0,83.25,25.0
+HubSpot,Finance,4,3,0,1,86.5,25.0
+Databricks,Customer Success,5,4,0,1,88.0,20.0
+HubSpot,Sales,5,4,1,0,82.6,20.0
+Salesforce,Customer Success,5,4,1,0,77.8,20.0
+Databricks,Finance,6,5,0,1,89.5,16.67
+HubSpot,Support,7,6,1,0,85.14,14.29
+Databricks,Operations,15,13,1,1,87.67,13.33
+Databricks,Support,8,7,1,0,87.75,12.5
+Snowflake,Operations,8,7,0,1,92.0,12.5
+BigQuery,Sales,10,9,0,1,89.5,10.0
+Snowflake,Customer Success,8,8,0,0,93.25,0.0
+BigQuery,Support,7,7,0,0,92.43,0.0
+Databricks,Sales,7,7,0,0,92.29,0.0
+HubSpot,Customer Success,5,5,0,0,92.2,0.0
+Salesforce,Sales,5,5,0,0,94.0,0.0
+Snowflake,Finance,5,5,0,0,92.2,0.0
+Snowflake,Support,5,5,0,0,94.2,0.0
+BigQuery,Customer Success,4,4,0,0,92.0,0.0
+Salesforce,Operations,4,4,0,0,93.0,0.0
